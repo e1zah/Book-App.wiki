@@ -61,28 +61,3 @@ Purpose and Learning Outcomes
 
 1. How to create a structured, user-friendly interface suitable for data input applications.
 
-
-**### BookApp Input Flow Diagram**
-+-------------------+
-|   User Interface  |
-+-------------------+
-|                   |
-|  Order Number     | <-- JTextField (input)
-|  Order Line       | <-- JTextField (input)
-|                   |
-+-------------------+
-        |
-        v
-+-------------------+
-|   Action Buttons  |
-+-------------------+
-| Add Order         | --> (Simulates adding order)
-| Remove Order      | --> (Simulates removing order)
-+-------------------+
-        |
-        v
-+-------------------+
-|  Scrollable Area  |
-+-------------------+
-|   JTextArea       | <-- Displays added orders
-+-------------------+
